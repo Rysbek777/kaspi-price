@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd" date="2026-12-19 02:47">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd" date="2026-12-19 03:31">
     <company>30373191</company>
     <merchantid>30373191</merchantid>
     <offers>
@@ -740,7 +740,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="10000.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">57967</cityprice>
+                <cityprice cityId="750000000">57965</cityprice>
             </cityprices>
         </offer>
         <offer sku="128968397_290263195">
@@ -857,7 +857,7 @@
                 <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="100.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">11597</cityprice>
+                <cityprice cityId="750000000">11596</cityprice>
                 <cityprice cityId="710000000">12490</cityprice>
             </cityprices>
         </offer>
@@ -951,7 +951,7 @@
                 <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="120.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">54108</cityprice>
+                <cityprice cityId="750000000">54105</cityprice>
                 <cityprice cityId="710000000">64880</cityprice>
             </cityprices>
         </offer>
