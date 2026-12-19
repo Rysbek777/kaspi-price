@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd" date="2026-12-19 11:45">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd" date="2026-12-19 12:30">
     <company>30373191</company>
     <merchantid>30373191</merchantid>
     <offers>
@@ -694,7 +694,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="100.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">35000</cityprice>
+                <cityprice cityId="750000000">40250</cityprice>
             </cityprices>
         </offer>
         <offer sku="160675248_075648551">
@@ -716,7 +716,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="200.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">38999</cityprice>
+                <cityprice cityId="750000000">44000</cityprice>
             </cityprices>
         </offer>
         <offer sku="119056394_905856344">
@@ -916,7 +916,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">19299</cityprice>
+                <cityprice cityId="750000000">21230</cityprice>
             </cityprices>
         </offer>
         <offer sku="149002274_256199174">
@@ -1061,7 +1061,7 @@
                 <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="120.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">52304</cityprice>
+                <cityprice cityId="750000000">52301</cityprice>
                 <cityprice cityId="710000000">57280</cityprice>
             </cityprices>
         </offer>
@@ -1084,7 +1084,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="10000.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">57949</cityprice>
+                <cityprice cityId="750000000">57947</cityprice>
             </cityprices>
         </offer>
         <offer sku="105543347_540768197">
@@ -1115,7 +1115,7 @@
                 <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="120.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">53987</cityprice>
+                <cityprice cityId="750000000">53966</cityprice>
                 <cityprice cityId="710000000">64880</cityprice>
             </cityprices>
         </offer>
