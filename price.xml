@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd" date="2026-12-19 17:12">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd" date="2026-12-19 18:04">
     <company>30373191</company>
     <merchantid>30373191</merchantid>
     <offers>
@@ -647,16 +647,6 @@
                 <cityprice cityId="750000000">36890</cityprice>
             </cityprices>
         </offer>
-        <offer sku="105957236_205938943">
-            <model>Комплект COMODO Simple, стол 160х80 см + 4 стула, белый, серый</model>
-            <brand>comodo</brand>
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="10000.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">98600</cityprice>
-            </cityprices>
-        </offer>
         <offer sku="128968397_290263195">
             <model>Обеденный стол Ideal TSEYU 421801558, 160х90x77 см, керамогранит, черный, белый</model>
             <brand>ideal-tseyu</brand>
@@ -664,7 +654,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">69988</cityprice>
+                <cityprice cityId="750000000">81370</cityprice>
             </cityprices>
         </offer>
         <offer sku="121373634_446406510">
@@ -674,79 +664,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">12500</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="104262133_233683710">
-            <model>Комплект SEM BRAND Орнамент, стол 150х80 см + 6 стульев, черный, бежевый</model>
-            <brand>sem-brand</brand>
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="10000.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">99990</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="105008618_050024298">
-            <model>Стул Кабриоль натуральный бук, 98x45x45 см, бежевый, золотой</model>
-            <brand />
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="100.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">40250</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="160675248_075648551">
-            <model>Стул Scandi Monte, 80x47x52 см, коричневый 1 шт.</model>
-            <brand>scandi</brand>
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="123.0" />
-                <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="123.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">30800</cityprice>
-                <cityprice cityId="710000000">29890</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="104532443_199959866">
-            <model>Стул Магнабук Кабриоль 1219, 97x45x45 см, белый</model>
-            <brand>magnabuk</brand>
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="200.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">44000</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="119056394_905856344">
-            <model>Стул Аримакс Hanwaiym-1, 98x40x40 см, черный</model>
-            <brand>arimaks</brand>
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">10890</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="116794924_319336368">
-            <model>Стул SEM BRAND 18-2024, 88x40x50 см, серый, бежевый</model>
-            <brand>sem-brand</brand>
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">10760</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="104532429_229869159">
-            <model>Стул Магнабук Кабриоль 1125, 97x45x45 см, бежевый</model>
-            <brand>magnabuk</brand>
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="100.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">38500</cityprice>
+                <cityprice cityId="750000000">14370</cityprice>
             </cityprices>
         </offer>
         <offer sku="132846946_935513213">
@@ -759,86 +677,6 @@
             <cityprices>
                 <cityprice cityId="750000000">49490</cityprice>
                 <cityprice cityId="710000000">45000</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="110618453_569601111">
-            <model>Стул M-Lider Чили, 87x45x37 см, светло серый</model>
-            <brand>m-lider</brand>
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="10000.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">16490</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="106027861_798031074">
-            <model>Стул COMODO Simple, 94x40x45 см, белый</model>
-            <brand>comodo</brand>
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="102.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">10440</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="118009904_104299852">
-            <model>Стул SEM BRAND Троя, 95x40x45 см, черный</model>
-            <brand>sem-brand</brand>
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="10000.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">10990</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="138963262_132002319">
-            <model>Стул ПРЕСТИЖ, 87x37x37 см, белый, бежевый 1 шт.</model>
-            <brand />
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="896.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">16490</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="104564509_894888664">
-            <model>Стул Магнабук Медальон 1102, 95x50x58 см, бежевый</model>
-            <brand>magnabuk</brand>
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">80500</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="108205992_025819068">
-            <model>Стул COMODO Simple, 94x40x45 см, черный</model>
-            <brand>comodo</brand>
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="994.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">13720</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="116903761_707642694">
-            <model>Комплект SEM BRAND Орнамент З, стол 150х80 см + 6 стульев, белый</model>
-            <brand>sem-brand</brand>
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">99990</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="122756328_046994578">
-            <model>Стул Ideal TSEYU Троя, 99x41.5x44 см, белый, бежевый</model>
-            <brand>ideal-tseyu</brand>
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="10000.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">11530</cityprice>
             </cityprices>
         </offer>
         <offer sku="160675199_371639697">
@@ -873,18 +711,6 @@
                 <cityprice cityId="750000000">93390</cityprice>
             </cityprices>
         </offer>
-        <offer sku="145227255_858664509">
-            <model>Обеденный стол KAGU-SHOP Vegas, 160х90x75 см, керамика, белый</model>
-            <brand>kagu-shop</brand>
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="450.0" />
-                <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="455.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">98840</cityprice>
-                <cityprice cityId="710000000">94890</cityprice>
-            </cityprices>
-        </offer>
         <offer sku="166969752_843900215">
             <model>Стул Arimax Alfa lux, 78x50x45 см, бежевый 1 шт.</model>
             <brand>arimax</brand>
@@ -909,16 +735,6 @@
                 <cityprice cityId="710000000">47200</cityprice>
             </cityprices>
         </offer>
-        <offer sku="123290430_926157152">
-            <model>Стул ZenZone, 86x52x52 см, серый</model>
-            <brand />
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">21230</cityprice>
-            </cityprices>
-        </offer>
         <offer sku="149002274_256199174">
             <model>Стул Палермо, 100x50x50 см, серый, белый 1 шт.</model>
             <brand />
@@ -941,26 +757,6 @@
                 <cityprice cityId="710000000">44890</cityprice>
             </cityprices>
         </offer>
-        <offer sku="116549656_850665951">
-            <model>Стул Диско-20400, 85x55x62 см, серый</model>
-            <brand />
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">22970</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="116492718_313228868">
-            <model>Стул Лебединый-10100, 87x44x51 см, бежевый</model>
-            <brand />
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">12610</cityprice>
-            </cityprices>
-        </offer>
         <offer sku="102866895_823003064">
             <model>Стул Магнабук Кабриоль, 98x48x48 см, золотой</model>
             <brand>magnabuk</brand>
@@ -969,16 +765,6 @@
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">43120</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="147000798_909031184">
-            <model>Стул Крутящийся стул Румба, 88x45x42 см, серый 1 шт.</model>
-            <brand />
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="9996.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">21760</cityprice>
             </cityprices>
         </offer>
         <offer sku="123525852_000569507">
@@ -999,16 +785,6 @@
             </availabilities>
             <cityprices>
                 <cityprice cityId="750000000">45100</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="135748512_191150288">
-            <model>Комплект стульев EMMA, 88x55x55 см, бежевый 2 шт.</model>
-            <brand />
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">92400</cityprice>
             </cityprices>
         </offer>
         <offer sku="106708225_474556459">
@@ -1053,38 +829,14 @@
                 <cityprice cityId="710000000">34490</cityprice>
             </cityprices>
         </offer>
-        <offer sku="179899562_207478425">
-            <model>Стул KAGU-SHOP C-61, 67x56x46 см, бежевый 1 шт.</model>
-            <brand>kagu-shop</brand>
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="120.0" />
-                <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="120.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">57520</cityprice>
-                <cityprice cityId="710000000">57280</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="139502613_310424320">
-            <model>Стул Kausar_ jihaz_Astana. Paradise 001 бежевый, 88x45x45 см, бежевый 1 шт.</model>
+        <offer sku="140393791_601249623">
+            <model>Раздвижной стол 17110398_004151467, 160х80x77 см, ЛДСП, мультиколор</model>
             <brand />
             <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="100.0" />
-                <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="100.0" />
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="9999.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">12740</cityprice>
-                <cityprice cityId="710000000">12490</cityprice>
-            </cityprices>
-        </offer>
-        <offer sku="115923340_670778813">
-            <model>Обеденный стол G-001, 140х80x77 см, керамогранит, белый</model>
-            <brand />
-            <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="10000.0" />
-            </availabilities>
-            <cityprices>
-                <cityprice cityId="750000000">63740</cityprice>
+                <cityprice cityId="750000000">56080</cityprice>
             </cityprices>
         </offer>
         <offer sku="105543347_540768197">
@@ -1097,14 +849,200 @@
                 <cityprice cityId="750000000">14970</cityprice>
             </cityprices>
         </offer>
-        <offer sku="140393791_601249623">
-            <model>Раздвижной стол 17110398_004151467, 160х80x77 см, ЛДСП, мультиколор</model>
-            <brand />
+        <offer sku="104564509_894888664">
+            <model>Стул Магнабук Медальон 1102, 95x50x58 см, бежевый</model>
+            <brand>magnabuk</brand>
             <availabilities>
-                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="9999.0" />
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">56080</cityprice>
+                <cityprice cityId="750000000">80500</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="104532429_229869159">
+            <model>Стул Магнабук Кабриоль 1125, 97x45x45 см, бежевый</model>
+            <brand>magnabuk</brand>
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="100.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">38500</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="105008618_050024298">
+            <model>Стул Кабриоль натуральный бук, 98x45x45 см, бежевый, золотой</model>
+            <brand />
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="100.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">40250</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="116794924_319336368">
+            <model>Стул SEM BRAND 18-2024, 88x40x50 см, серый, бежевый</model>
+            <brand>sem-brand</brand>
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">10760</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="123290430_926157152">
+            <model>Стул ZenZone, 86x52x52 см, серый</model>
+            <brand />
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">21230</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="104532443_199959866">
+            <model>Стул Магнабук Кабриоль 1219, 97x45x45 см, белый</model>
+            <brand>magnabuk</brand>
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="200.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">44000</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="104262133_233683710">
+            <model>Комплект SEM BRAND Орнамент, стол 150х80 см + 6 стульев, черный, бежевый</model>
+            <brand>sem-brand</brand>
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="10000.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">99990</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="160675248_075648551">
+            <model>Стул Scandi Monte, 80x47x52 см, коричневый 1 шт.</model>
+            <brand>scandi</brand>
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="123.0" />
+                <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="123.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">30800</cityprice>
+                <cityprice cityId="710000000">29890</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="147000798_909031184">
+            <model>Стул Крутящийся стул Румба, 88x45x42 см, серый 1 шт.</model>
+            <brand />
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="9996.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">21760</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="105957236_205938943">
+            <model>Комплект COMODO Simple, стол 160х80 см + 4 стула, белый, серый</model>
+            <brand>comodo</brand>
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="10000.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">98600</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="106027861_798031074">
+            <model>Стул COMODO Simple, 94x40x45 см, белый</model>
+            <brand>comodo</brand>
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="102.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">10440</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="108205992_025819068">
+            <model>Стул COMODO Simple, 94x40x45 см, черный</model>
+            <brand>comodo</brand>
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="994.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">13720</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="118009904_104299852">
+            <model>Стул SEM BRAND Троя, 95x40x45 см, черный</model>
+            <brand>sem-brand</brand>
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="10000.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">10990</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="116549656_850665951">
+            <model>Стул Диско-20400, 85x55x62 см, серый</model>
+            <brand />
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">22970</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="139502613_310424320">
+            <model>Стул Kausar_ jihaz_Astana. Paradise 001 бежевый, 88x45x45 см, бежевый 1 шт.</model>
+            <brand />
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="100.0" />
+                <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="100.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">12750</cityprice>
+                <cityprice cityId="710000000">12490</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="115923340_670778813">
+            <model>Обеденный стол G-001, 140х80x77 см, керамогранит, белый</model>
+            <brand />
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="10000.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">69180</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="145227255_858664509">
+            <model>Обеденный стол KAGU-SHOP Vegas, 160х90x75 см, керамика, белый</model>
+            <brand>kagu-shop</brand>
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="450.0" />
+                <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="455.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">98990</cityprice>
+                <cityprice cityId="710000000">94890</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="135748512_191150288">
+            <model>Комплект стульев EMMA, 88x55x55 см, бежевый 2 шт.</model>
+            <brand />
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">92400</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="138963262_132002319">
+            <model>Стул ПРЕСТИЖ, 87x37x37 см, белый, бежевый 1 шт.</model>
+            <brand />
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="896.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">16490</cityprice>
             </cityprices>
         </offer>
         <offer sku="171704063_333736741">
@@ -1115,8 +1053,70 @@
                 <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="120.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">59270</cityprice>
+                <cityprice cityId="750000000">53937</cityprice>
                 <cityprice cityId="710000000">64880</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="110618453_569601111">
+            <model>Стул M-Lider Чили, 87x45x37 см, светло серый</model>
+            <brand>m-lider</brand>
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="10000.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">14998</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="119056394_905856344">
+            <model>Стул Аримакс Hanwaiym-1, 98x40x40 см, черный</model>
+            <brand>arimaks</brand>
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">10423</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="179899562_207478425">
+            <model>Стул KAGU-SHOP C-61, 67x56x46 см, бежевый 1 шт.</model>
+            <brand>kagu-shop</brand>
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="120.0" />
+                <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="120.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">52301</cityprice>
+                <cityprice cityId="710000000">57280</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="116903761_707642694">
+            <model>Комплект SEM BRAND Орнамент З, стол 150х80 см + 6 стульев, белый</model>
+            <brand>sem-brand</brand>
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">98999</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="116492718_313228868">
+            <model>Стул Лебединый-10100, 87x44x51 см, бежевый</model>
+            <brand />
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">11469</cityprice>
+            </cityprices>
+        </offer>
+        <offer sku="122756328_046994578">
+            <model>Стул Ideal TSEYU Троя, 99x41.5x44 см, белый, бежевый</model>
+            <brand>ideal-tseyu</brand>
+            <availabilities>
+                <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="10000.0" />
+            </availabilities>
+            <cityprices>
+                <cityprice cityId="750000000">10500</cityprice>
             </cityprices>
         </offer>
     <offer sku="192430726_ARX3"><model>Стул ADIOR Aldo ARMX, 87x50x47 см, бежевый 1 шт.</model><brand>ADIOR</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">28979</cityprice></cityprices></offer><offer sku="192422564_ARX4"><model>Стул HANSHAIYM MARKET Aldo, 85x48x47 см, бежевый 1 шт.</model><brand>HANSHAIYM MARKET</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">28949</cityprice></cityprices></offer><offer sku="160582135_ARX17"><model>Стул KAGU-SHOP Dolce, 92x50x43 см, серый 1 шт.</model><brand>KAGU-SHOP</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">21713</cityprice></cityprices></offer><offer sku="192118016_ARX18"><model>Стул ADIOR Chiko ARMX, 85x50x50 см, бежевый 1 шт.</model><brand>ADIOR</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">29499</cityprice></cityprices></offer><offer sku="192432857_ARX19"><model>Стул ADIOR Zoyo ARMX, 85x50x50 см, бежевый 1 шт.</model><brand>ADIOR</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">36749</cityprice></cityprices></offer><offer sku="192431117_ARX20"><model>Стул ADIOR Zee ARMX, 84x55x50 см, бежевый 1 шт.</model><brand>ADIOR</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">29996</cityprice></cityprices></offer><offer sku="132872349_ARX21"><model>Стул VNT A1, 84x40x40 см, бежевый 1 шт.</model><brand>Без бренда</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">18800</cityprice></cityprices></offer></offers>
