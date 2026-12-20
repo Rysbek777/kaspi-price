@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd" date="2026-12-20 15:46">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd" date="2026-12-20 16:34">
     <company>30373191</company>
     <merchantid>30373191</merchantid>
     <offers>
@@ -774,7 +774,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1400.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">9999</cityprice>
+                <cityprice cityId="750000000">11000</cityprice>
             </cityprices>
         </offer>
         <offer sku="145923275_675374495">
@@ -886,7 +886,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">10500</cityprice>
+                <cityprice cityId="750000000">10760</cityprice>
             </cityprices>
         </offer>
         <offer sku="123290430_926157152">
@@ -978,7 +978,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="10000.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">9999</cityprice>
+                <cityprice cityId="750000000">10990</cityprice>
             </cityprices>
         </offer>
         <offer sku="116549656_850665951">
@@ -1064,7 +1064,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="10000.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">14998</cityprice>
+                <cityprice cityId="750000000">16490</cityprice>
             </cityprices>
         </offer>
         <offer sku="119056394_905856344">
