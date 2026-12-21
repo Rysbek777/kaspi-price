@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd" date="2026-12-21 23:15">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://kaspi.kz/kaspishopping.xsd" date="2026-12-22 00:05">
     <company>30373191</company>
     <merchantid>30373191</merchantid>
     <offers>
@@ -809,7 +809,7 @@
                 <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="120.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">53399</cityprice>
+                <cityprice cityId="750000000">52804</cityprice>
                 <cityprice cityId="710000000">64880</cityprice>
             </cityprices>
         </offer>
@@ -902,7 +902,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="896.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">14995</cityprice>
+                <cityprice cityId="750000000">14993</cityprice>
             </cityprices>
         </offer>
         <offer sku="108205992_025819068">
@@ -942,7 +942,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="100.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">38390</cityprice>
+                <cityprice cityId="750000000">42240</cityprice>
             </cityprices>
         </offer>
         <offer sku="166968155_438990826">
@@ -953,7 +953,7 @@
                 <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="100.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">47200</cityprice>
+                <cityprice cityId="750000000">51920</cityprice>
                 <cityprice cityId="710000000">47200</cityprice>
             </cityprices>
         </offer>
@@ -965,7 +965,7 @@
                 <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="123.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">29900</cityprice>
+                <cityprice cityId="750000000">30800</cityprice>
                 <cityprice cityId="710000000">29900</cityprice>
             </cityprices>
         </offer>
@@ -976,7 +976,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="1000.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">11344</cityprice>
+                <cityprice cityId="750000000">12470</cityprice>
             </cityprices>
         </offer>
         <offer sku="101403802_781788233">
@@ -986,7 +986,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="100.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">83900</cityprice>
+                <cityprice cityId="750000000">93390</cityprice>
             </cityprices>
         </offer>
         <offer sku="160675199_371639697">
@@ -997,7 +997,7 @@
                 <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="125.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">41290</cityprice>
+                <cityprice cityId="750000000">45430</cityprice>
                 <cityprice cityId="710000000">41290</cityprice>
             </cityprices>
         </offer>
@@ -1009,7 +1009,7 @@
                 <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="123.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">44890</cityprice>
+                <cityprice cityId="750000000">49390</cityprice>
                 <cityprice cityId="710000000">44890</cityprice>
             </cityprices>
         </offer>
@@ -1020,7 +1020,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="100.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">37500</cityprice>
+                <cityprice cityId="750000000">43120</cityprice>
             </cityprices>
         </offer>
         <offer sku="100046515_400584487">
@@ -1030,7 +1030,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="100.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">83990</cityprice>
+                <cityprice cityId="750000000">93390</cityprice>
             </cityprices>
         </offer>
         <offer sku="145923275_675374495">
@@ -1040,7 +1040,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="100.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">45000</cityprice>
+                <cityprice cityId="750000000">45100</cityprice>
             </cityprices>
         </offer>
         <offer sku="116794924_319336368">
@@ -1060,7 +1060,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="9999.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">50989</cityprice>
+                <cityprice cityId="750000000">56070</cityprice>
             </cityprices>
         </offer>
         <offer sku="100840959_807609366">
@@ -1070,7 +1070,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="10000.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">55000</cityprice>
+                <cityprice cityId="750000000">62590</cityprice>
             </cityprices>
         </offer>
         <offer sku="110586398_881752940">
@@ -1080,7 +1080,7 @@
                 <availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="100.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">37000</cityprice>
+                <cityprice cityId="750000000">42550</cityprice>
             </cityprices>
         </offer>
         <offer sku="160123651_422552878">
@@ -1091,7 +1091,7 @@
                 <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="125.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">34490</cityprice>
+                <cityprice cityId="750000000">37950</cityprice>
                 <cityprice cityId="710000000">34490</cityprice>
             </cityprices>
         </offer>
@@ -1115,9 +1115,9 @@
                 <availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="120.0" />
             </availabilities>
             <cityprices>
-                <cityprice cityId="750000000">52301</cityprice>
+                <cityprice cityId="750000000">52298</cityprice>
                 <cityprice cityId="710000000">57280</cityprice>
             </cityprices>
         </offer>
-    <offer sku="192430726_ARX3"><model>Стул ADIOR Aldo ARMX, 87x50x47 см, бежевый 1 шт.</model><brand>ADIOR</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /><availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">28979</cityprice><cityprice cityId="710000000">27980</cityprice></cityprices></offer><offer sku="192422564_ARX4"><model>Стул HANSHAIYM MARKET Aldo, 85x48x47 см, бежевый 1 шт.</model><brand>HANSHAIYM MARKET</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /><availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">28949</cityprice><cityprice cityId="710000000">27950</cityprice></cityprices></offer><offer sku="160582135_ARX17"><model>Стул KAGU-SHOP Dolce, 92x50x43 см, серый 1 шт.</model><brand>KAGU-SHOP</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /><availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">21713</cityprice><cityprice cityId="710000000">20356</cityprice></cityprices></offer><offer sku="192118016_ARX18"><model>Стул ADIOR Chiko ARMX, 85x50x50 см, бежевый 1 шт.</model><brand>ADIOR</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /><availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">29499</cityprice><cityprice cityId="710000000">28500</cityprice></cityprices></offer><offer sku="192432857_ARX19"><model>Стул ADIOR Zoyo ARMX, 85x50x50 см, бежевый 1 шт.</model><brand>ADIOR</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /><availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">36749</cityprice><cityprice cityId="710000000">35750</cityprice></cityprices></offer><offer sku="192431117_ARX20"><model>Стул ADIOR Zee ARMX, 84x55x50 см, бежевый 1 шт.</model><brand>ADIOR</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /><availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">29996</cityprice><cityprice cityId="710000000">28997</cityprice></cityprices></offer><offer sku="132872349_ARX21"><model>Стул VNT A1, 84x40x40 см, бежевый 1 шт.</model><brand>Без бренда</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /><availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">18800</cityprice><cityprice cityId="710000000">17800</cityprice></cityprices></offer></offers>
+    <offer sku="192430726_ARX3"><model>Стул ADIOR Aldo ARMX, 87x50x47 см, бежевый 1 шт.</model><brand>ADIOR</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /><availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">28979</cityprice><cityprice cityId="710000000">27980</cityprice></cityprices></offer><offer sku="192422564_ARX4"><model>Стул HANSHAIYM MARKET Aldo, 85x48x47 см, бежевый 1 шт.</model><brand>HANSHAIYM MARKET</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /><availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">28949</cityprice><cityprice cityId="710000000">27950</cityprice></cityprices></offer><offer sku="160582135_ARX17"><model>Стул KAGU-SHOP Dolce, 92x50x43 см, серый 1 шт.</model><brand>KAGU-SHOP</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /><availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">21337</cityprice><cityprice cityId="710000000">20338</cityprice></cityprices></offer><offer sku="192118016_ARX18"><model>Стул ADIOR Chiko ARMX, 85x50x50 см, бежевый 1 шт.</model><brand>ADIOR</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /><availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">29499</cityprice><cityprice cityId="710000000">28500</cityprice></cityprices></offer><offer sku="192432857_ARX19"><model>Стул ADIOR Zoyo ARMX, 85x50x50 см, бежевый 1 шт.</model><brand>ADIOR</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /><availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">36749</cityprice><cityprice cityId="710000000">35750</cityprice></cityprices></offer><offer sku="192431117_ARX20"><model>Стул ADIOR Zee ARMX, 84x55x50 см, бежевый 1 шт.</model><brand>ADIOR</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /><availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">29996</cityprice><cityprice cityId="710000000">28997</cityprice></cityprices></offer><offer sku="132872349_ARX21"><model>Стул VNT A1, 84x40x40 см, бежевый 1 шт.</model><brand>Без бренда</brand><availabilities><availability available="yes" storeId="30373191_PP1" preOrder="0" stockCount="5.0" /><availability available="yes" storeId="30373191_PP3" preOrder="0" stockCount="5.0" /></availabilities><cityprices><cityprice cityId="750000000">18800</cityprice><cityprice cityId="710000000">17800</cityprice></cityprices></offer></offers>
 </kaspi_catalog>
